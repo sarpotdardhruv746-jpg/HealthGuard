@@ -1,0 +1,10 @@
+
+{
+  "name": "HealthGuard: Sanitation Worker Safety",
+  "description": "An industrial safety-themed web application for sanitation workers to check symptoms using text, voice, or images, get emergency remedies, and find nearby doctors. The app uses AI to provide decision support but not medical diagnoses.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
